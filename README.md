@@ -56,7 +56,7 @@
 |    Title    |   Description   | Technologies Used   |   Link   |
 |:-----------:|:---------------:|:-------------------:|:--------:|
 | _*Blue Work*_ | Agentic AI App for Informal Economy | JavaScript , Node.js , React-Native | <a href='https://github.com/anon-public/Blue-Work-AI-Hackathon-'>Repo Link</a> |
-
+| _*MileMark*_ | Accomplishing Task and Taking Notes in a new way | JavaScript , Node.js , React-Native | <a href='https://github.com/anon-public/MileMark'>Repo Link</a> |
 </div>
 
 ---
