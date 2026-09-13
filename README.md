@@ -1,5 +1,5 @@
 ## 👋 Hi I'm **Abdullah Riaz**,
-**React Native Engineer**
+**React Native Developer**
 
 ## About Me
 
