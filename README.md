@@ -43,7 +43,8 @@ Bridging the gap between pixel perfect **React Native** interfaces and intellige
 |    Title    |   Description   | Technologies Used   |   Link   |
 |:-----------:|:---------------:|:-------------------:|:--------:|
 | _*Expent*_ | AI-powered expense-tracking and budgeting platform | React , TailwindCSS | <a href='https://github.com/anon-public/expense_tracking'>Repo Link</a> |
-| _*Clarity Login Page*_ | Demostrated Frontend Logic in a login Page | JavaScript TailwindCSS | <a href='https://github.com/anon-public/Clarity_login_page_Tailwind_CSS'>Repo Link</a> |
+| _*Voyager 1 Storyboard*_ | An interactive storyboard describing Voyager 1 Journey | HTML5 , CSS3, JavaScript | <a href='https://github.com/anon-public/The_22W_Whisper_Voyager_1'>Repo Link</a> |
+| _*Clarity Login Page*_ | Demonstrated Frontend Logic in a login Page | JavaScript TailwindCSS | <a href='https://github.com/anon-public/Clarity_login_page_Tailwind_CSS'>Repo Link</a> |
 
 </div>
 
