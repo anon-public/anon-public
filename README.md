@@ -5,7 +5,7 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://abdullah-riaz-portfolio.pages.dev/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/abdullah-riaz-ch)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](abdullahriazch02@gmail.com)
-[![Resume](https://img.shields.io/badge/Resume-16A34A?style=for-the-badge&logo=readthedocs&logoColor=white)](https://drive.google.com/file/d/1YS416n2-qvcU9RIULjxsGHipWZwRYMT9/view?usp=drive_link)
+[![Resume](https://img.shields.io/badge/Resume-16A34A?style=for-the-badge&logo=readthedocs&logoColor=white)](https://drive.google.com/file/d/1oxTNgoHMIg7UaX42sh1ygWEkLpXfzEBh/view?usp=sharing)
 
 ---
 ## About Me
