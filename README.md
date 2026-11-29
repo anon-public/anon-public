@@ -56,7 +56,7 @@ I'm a FinTech undergraduate at **FAST-NUCES**, building cross-platform mobile ap
 
 | Project | Overview | Tech Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **Expent** | Expense-tracking and budgeting web application with category analytics, recurring budget limits, and responsive dashboard views. | React, Tailwind CSS, Next.js, Node.js, Clerk | [Code](https://github.com/anon-public/expense_tracking) |
+| **Expent** | Expense-tracking and budgeting web application with category analytics and responsive dashboard views. | React, Tailwind CSS, Next.js, Node.js, Clerk | [Code](https://github.com/anon-public/expense_tracking) |
 | **Cloud-Tunneled Ollama Gateway** |A free LLM setup that runs open-weight models using Ollama on Google Colab GPUs and connects them to Open WebUI through a secure Cloudflare Tunnel. | Python, Ollama, Google Colab, Cloudflare Tunnels, Open WebUI | [Code](https://github.com/anon-public/Cloud-Tunneled-Ollama-Gateway) |
 
 ---
