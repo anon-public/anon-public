@@ -10,7 +10,7 @@
 ---
 ## About Me
 
-I'm a FinTech undergraduate at FAST-NUCES, building cross-platform mobile apps and the backend APIs that power them. I focus on clean React Native (Expo) interfaces, state management with Zustand, and structured Node.js + SQLite backends.
+I'm a FinTech undergraduate at **FAST-NUCES**, building cross-platform mobile apps and the backend APIs that power them. I focus on clean React Native (Expo) interfaces, state management with **Zustand**, and structured **Node.js + SQLite** backends.
 
 - **Current Focus:** Shipping full-stack React Native apps with offline-first persistence, RESTful APIs, and EAS preview builds.
 - **How to Test My Apps:**  Every mobile project below includes a standalone Android .apk under GitHub Releases and a walkthrough in its README.
@@ -48,18 +48,16 @@ I'm a FinTech undergraduate at FAST-NUCES, building cross-platform mobile apps a
 
 | Project | Overview | Tech Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **Blue Work** | Full-stack mobile platform connecting informal-sector workers with job leads via an agentic AI workflow, JWT auth, and async Redux state management. | React Native, Expo, Redux Toolkit, Node.js, Express.js, PostgreSQL | [Code](https://github.com/your-username/blue-work) • [APK](https://github.com/your-username/blue-work/releases) • [Demo](https://your-demo-link.com) |
-| **MileMark** | Offline-first notes and task management app supporting categorized workflows, persistent client state, and synced relational storage. | React Native, Expo, Redux Toolkit, NativeWind, PostgreSQL | [Code](https://github.com/your-username/milemark) • [APK](https://github.com/your-username/milemark/releases) • [Demo](https://your-demo-link.com) |
+| **BlockPay** | A Python based blockchain demonstration integrated with a React Native mobile application, featuring core blockchain concepts and dynamic UI rendering through an XML driven dashboard powered by a Flask API.  | React Native, Expo, JavaScript (ES6+), SQLite, AsyncStorage, Python, Flask  | [Code](https://github.com/anon-public/BlockPay) • [APK](https://github.com/anon-public/BlockPay/releases) • [Demo](https://github.com/anon-public/BlockPay#demo) |
+| **Blue Work** | Full-stack mobile platform finding informal-sector workers via an agentic AI workflow. | React Native, Expo, JavaScript (ES6+), Node.js, Express.js, Google Sheets API  | [Code](https://github.com/anon-public/Blue-Work-AI-Hackathon-) • [APK](https://github.com/anon-public/Blue-Work-AI-Hackathon-/releases/tag/Blue_Work_v1.0.0) • [Demo](https://github.com/anon-public/Blue-Work-AI-Hackathon-#demo) |
+| **MileMark** | Offline-first notes and task management app supporting persistent client state and synced relational storage. | React Native, Expo, Zustand, NativeWind, SQLite | [Code](https://github.com/anon-public/MileMark) • [APK](https://github.com/anon-public/MileMark/releases) • [Demo](https://github.com/anon-public/MileMark#demo) |
 
 ### Full-Stack Web & AI Infrastructure
 
 | Project | Overview | Tech Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **Expent** | Expense-tracking and budgeting web application with category analytics, recurring budget limits, and responsive dashboard views. | React, Tailwind CSS, Node.js, PostgreSQL | [Code](https://github.com/your-username/expent) • [Live](https://your-live-link.com) |
-| **Cloud-Tunneled Ollama Gateway** | Zero-cost remote LLM inference setup running open-weight models via Ollama on Google Colab GPU instances, exposed securely to Open WebUI through Cloudflare Tunnels. | Python, Ollama, Google Colab, Cloudflare Tunnels, Open WebUI | [Code](https://github.com/your-username/ollama-colab-gateway) |
-
-
-
+| **Expent** | Expense-tracking and budgeting web application with category analytics, recurring budget limits, and responsive dashboard views. | React, Tailwind CSS, Next.js, Node.js, Clerk | [Code](https://github.com/anon-public/expense_tracking) |
+| **Cloud-Tunneled Ollama Gateway** |A free LLM setup that runs open-weight models using Ollama on Google Colab GPUs and connects them to Open WebUI through a secure Cloudflare Tunnel. | Python, Ollama, Google Colab, Cloudflare Tunnels, Open WebUI | [Code](https://github.com/anon-public/Cloud-Tunneled-Ollama-Gateway) |
 
 ---
 
