@@ -10,10 +10,10 @@
 ---
 ## About Me
 
-I'm a FinTech undergraduate at **FAST-NUCES**, building cross-platform mobile apps and the backend APIs that power them. I focus on clean React Native (Expo) interfaces, state management with **Zustand**, and structured **Node.js + SQLite** backends.
+I'm a FinTech undergraduate student at **FAST-NUCES**, building cross-platform mobile apps and the associated backend systems. My development focuses on clean React Native (Expo) interfaces, state management with **Zustand**, and structured **Node.js and SQLite** backends.
 
-- **Current Focus:** Shipping full-stack React Native apps with offline-first persistence, RESTful APIs, and EAS preview builds.
-- **How to Test My Apps:**  Every mobile project below includes a standalone Android .apk under GitHub Releases and a walkthrough in its README.
+- **Current Work:** Shipping full-stack React Native apps with offline-first persistence, RESTful APIs, and EAS preview builds.
+- **Testing My Apps:**  Each mobile project below includes a standalone Android .apk under GitHub Releases and a walkthrough in its README.
 
 ---
 
