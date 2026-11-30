@@ -10,7 +10,7 @@
 ---
 ## About Me
 
-I'm a FinTech undergraduate student at **FAST-NUCES**, building cross-platform mobile apps and the associated backend systems. My development focuses on clean React Native (Expo) interfaces, state management with **Zustand**, and structured **Node.js and SQLite** backends.
+Undergraduate student in FinTech at FAST-NUCES, with expertise in developing cross-platform mobile apps and the associated backend systems. My development focuses on clean React Native (Expo) interfaces, state management with Zustand, and structured Node.js and SQLite backends.
 
 - **Current Work:** Shipping full-stack React Native apps with offline-first persistence, RESTful APIs, and EAS preview builds.
 - **Testing My Apps:**  Each mobile project below includes a standalone Android .apk under GitHub Releases and a walkthrough in its README.
@@ -48,7 +48,7 @@ I'm a FinTech undergraduate student at **FAST-NUCES**, building cross-platform m
 
 | Project | Overview | Tech Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **BlockPay** | A Python based blockchain demonstration integrated with a React Native mobile application, featuring core blockchain concepts and dynamic UI rendering through an XML driven dashboard powered by a Flask API.  | React Native, Expo, JavaScript (ES6+), SQLite, AsyncStorage, Python, Flask  | [Code](https://github.com/anon-public/BlockPay) • [APK](https://github.com/anon-public/BlockPay/releases) • [Demo](https://github.com/anon-public/BlockPay#demo) |
+| **BlockPay** | A Python based blockchain demonstration integrated with a React Native mobile application, featuring core blockchain concepts and dynamic UI rendering through an XML driven dashboard. | React Native, Expo, JavaScript (ES6+), SQLite, AsyncStorage, Python, Flask  | [Code](https://github.com/anon-public/BlockPay) • [APK](https://github.com/anon-public/BlockPay/releases) • [Demo](https://github.com/anon-public/BlockPay#demo) |
 | **Blue Work** | Full-stack mobile platform finding informal-sector workers via an agentic AI workflow. | React Native, Expo, JavaScript (ES6+), Node.js, Express.js, Google Sheets API  | [Code](https://github.com/anon-public/Blue-Work-AI-Hackathon-) • [APK](https://github.com/anon-public/Blue-Work-AI-Hackathon-/releases/tag/Blue_Work_v1.0.0) • [Demo](https://github.com/anon-public/Blue-Work-AI-Hackathon-#demo) |
 | **MileMark** | Offline-first notes and task management app supporting persistent client state and synced relational storage. | React Native, Expo, Zustand, NativeWind, SQLite | [Code](https://github.com/anon-public/MileMark) • [APK](https://github.com/anon-public/MileMark/releases) • [Demo](https://github.com/anon-public/MileMark#demo) |
 
