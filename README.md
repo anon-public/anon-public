@@ -48,16 +48,16 @@ Undergraduate student in FinTech at FAST-NUCES, with expertise in developing cro
 
 | Project | Overview | Tech Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **BlockPay** | A Python based blockchain demonstration integrated with a React Native mobile application, featuring core blockchain concepts and dynamic UI rendering through an XML driven dashboard. | React Native, Expo, JavaScript (ES6+), SQLite, AsyncStorage, Python, Flask  | [Code](https://github.com/anon-public/BlockPay) • [APK](https://github.com/anon-public/BlockPay/releases) • [Demo](https://github.com/anon-public/BlockPay#demo) |
+| **BlockPay** | Python based blockchain demonstration connected via Fask API to a  React Native mobile app, featuring core blockchain mechanics and a dynamic XML  driven UI dashboard.| React Native, Expo, JavaScript (ES6+), SQLite, AsyncStorage, Python, Flask  | [Code](https://github.com/anon-public/BlockPay) • [APK](https://github.com/anon-public/BlockPay/releases) • [Demo](https://github.com/anon-public/BlockPay#demo) |
 | **Blue Work** | Full-stack mobile platform finding informal-sector workers via an agentic AI workflow. | React Native, Expo, JavaScript (ES6+), Node.js, Express.js, Google Sheets API  | [Code](https://github.com/anon-public/Blue-Work-AI-Hackathon-) • [APK](https://github.com/anon-public/Blue-Work-AI-Hackathon-/releases/tag/Blue_Work_v1.0.0) • [Demo](https://github.com/anon-public/Blue-Work-AI-Hackathon-#demo) |
-| **MileMark** | Offline-first notes and task management app supporting persistent client state and synced relational storage. | React Native, Expo, Zustand, NativeWind, SQLite | [Code](https://github.com/anon-public/MileMark) • [APK](https://github.com/anon-public/MileMark/releases) • [Demo](https://github.com/anon-public/MileMark#demo) |
+| **MileMark** | Offline-first notes and task management app supporting persistent state management and notification scheduling. | React Native, Expo, Zustand, NativeWind, SQLite | [Code](https://github.com/anon-public/MileMark) • [APK](https://github.com/anon-public/MileMark/releases) • [Demo](https://github.com/anon-public/MileMark#demo) |
 
 ### Full-Stack Web & AI Infrastructure
 
 | Project | Overview | Tech Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **Expent** | Expense-tracking and budgeting web application with category analytics and responsive dashboard views. | React, Tailwind CSS, Next.js, Node.js, Clerk | [Code](https://github.com/anon-public/expense_tracking) |
-| **Cloud-Tunneled Ollama Gateway** |A free LLM setup that runs open-weight models using Ollama on Google Colab GPUs and connects them to Open WebUI through a secure Cloudflare Tunnel. | Python, Ollama, Google Colab, Cloudflare Tunnels, Open WebUI | [Code](https://github.com/anon-public/Cloud-Tunneled-Ollama-Gateway) |
+| **Expent** | Expense-tracking and budgeting web application with category-wise analytics and responsive dashboard views. | React, Tailwind CSS, Next.js, Node.js, Clerk | [Code](https://github.com/anon-public/expense_tracking) |
+| **Cloud-Tunneled Ollama Gateway** | Deploy open-weight models with Ollama on free Google Colab GPUs and connect to Open WebUI over Cloudflare Tunnel. | Python, Ollama, Google Colab, Cloudflare Tunnels, Open WebUI | [Code](https://github.com/anon-public/Cloud-Tunneled-Ollama-Gateway) |
 
 ---
 
