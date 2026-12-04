@@ -50,7 +50,7 @@ Undergraduate student at FAST-NUCES, with expertise in developing cross-platform
 | :--- | :--- | :--- | :--- |
 | **BlockPay** | Python based blockchain demonstration connected via Fask API to a  React Native mobile app, featuring core blockchain mechanics and a dynamic XML  driven UI dashboard.| React Native, Expo, JavaScript (ES6+), SQLite, AsyncStorage, Python, Flask  | [Code](https://github.com/anon-public/BlockPay) • [APK](https://github.com/anon-public/BlockPay/releases) • [Demo](https://github.com/anon-public/BlockPay#demo) |
 | **Blue Work** | Full-stack mobile platform finding informal sector workers via an agentic AI workflow. | React Native, Expo, JavaScript (ES6+), Node.js, Express.js, Google Sheets API  | [Code](https://github.com/anon-public/Blue-Work-AI-Hackathon-) • [APK](https://github.com/anon-public/Blue-Work-AI-Hackathon-/releases/tag/Blue_Work_v1.0.0) • [Demo](https://github.com/anon-public/Blue-Work-AI-Hackathon-#demo) |
-| **MileMark** | Offline first React Native and Expo notes and task management app supporting persistent state management by Zustand and local push notifications. | React Native, Expo, Zustand, NativeWind, SQLite | [Code](https://github.com/anon-public/MileMark) • [APK](https://github.com/anon-public/MileMark/releases) • [Demo](https://github.com/anon-public/MileMark#demo) |
+| **MileMark** | Offline first notes and task management app supporting persistent state management and local push notifications. | React Native, Expo, Zustand, NativeWind, SQLite | [Code](https://github.com/anon-public/MileMark) • [APK](https://github.com/anon-public/MileMark/releases) • [Demo](https://github.com/anon-public/MileMark#demo) |
 
 ### Full-Stack Web & AI Infrastructure
 
